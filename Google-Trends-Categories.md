@@ -1,5 +1,9 @@
 # Category listing
-_\<Category\>: \<id\>_
+**Sub-lists are sub-categories (or children) of the parent list**
+
+*This list was formatted from the following query:* https://trends.google.com/trends/api/explore/pickers/category?hl=en-US&tz=240
+
+*\<Category\>: \<id\>*
 * All categories: 0
   * Arts & Entertainment: 3
     * Celebrities & Entertainment News: 184
